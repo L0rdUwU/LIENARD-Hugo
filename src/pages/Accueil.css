@@ -1,0 +1,130 @@
+@font-face {
+  font-family: 'DIN Bold';
+  src: url('/fonts/DIN Bold.Ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.home-page {
+  font-family: 'DIN Bold', sans-serif;
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.home-container1 {
+  text-align: center;
+  padding: 20px;
+}
+
+.typing-title {
+  font-size: 3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #FFFFFF;
+}
+
+.presentation {
+  font-size: 2rem;
+}
+
+.separator {
+  width: 120px;
+  height: 2px;
+  background-color: #1a9fff;
+  border: none;
+  margin: 20px auto;
+}
+
+.subtitle {
+  font-size: 1.5rem;
+  color: #c7d5e0;
+  max-width: 1100px; 
+  text-align: center;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.subtitle2 {
+  font-size: 1.2rem;
+  color: #c7d5e0;
+  max-width: 1100px; 
+  text-align: center;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+.section1 {
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.section2 {
+  height: 40vh;
+  display: flex;
+  flex-direction: column;
+  background-color: black;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.section3 {
+  height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.simple-button {
+  margin-top: 20px;
+  padding: 14px 28px;
+  background-color: #5c7e10;
+  color: white;
+  border: none;
+  border-radius: 1px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.simple-button:hover {
+  background-color: #6cae14;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.dl-button {
+  padding: 14px 26px;
+  background-color: #5c7e10;
+  color: white;
+  border: none;
+  border-radius: 1px;
+  font-family: inherit;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  text-decoration: none;
+  display: inline-block;
+  text-align: center;
+}
+
+.dl-button:hover {
+  background-color: #7aa127;
+}

@@ -1,0 +1,62 @@
+.audio-box {
+  position: absolute;
+  top: 60px;
+  right: 20px;
+  background-color: #2a475e;
+  color: #c7d5e0;
+  padding: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.7);
+  width: 280px;
+  text-align: center;
+  z-index: 10;
+  border-radius: 8px;
+}
+
+.audio-title {
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.audio-controls {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  position: relative;
+}
+
+.audio-controls button {
+  all: unset;
+  color: #c7d5e0;
+  font-size: 20px;
+  cursor: pointer;
+  padding: 5px;
+  transition: color 0.3s ease;
+}
+
+.audio-controls button:hover {
+  color: #ffffff;
+}
+
+.volume-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.volume-slider {
+  position: absolute;
+  right: 100%;
+  width: 80px;
+  transform: rotate(270deg);
+  transform-origin: right center;
+  bottom: 50%;
+  margin-right: 10px;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.volume-container:hover .volume-slider {
+  opacity: 1;
+}
